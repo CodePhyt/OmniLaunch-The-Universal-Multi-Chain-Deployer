@@ -1,0 +1,82 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Solidity
+node_modules/
+*.sol.js
+*.sol.json
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Private keys and secrets
+*.key
+*.pem
+secrets/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Compiled Solidity
+*.sol.js
+*.sol.json
+
+# Aider/Cursor AI
+.aider/
+.aider.tags.cache.v3/
+.aide/
+.aitk/
+
+# Project specific
+*.pyc
+__pycache__/

@@ -1,0 +1,23 @@
+# Core Web3 Libraries
+web3>=6.15.0
+eth-account>=0.10.0
+eth-utils>=2.3.1
+
+# Solana Libraries
+solana>=0.30.2
+solders>=0.18.1
+spl-token>=0.1.0
+
+# Solidity Compiler
+py-solc-x>=2.0.0
+
+# CLI and UI
+click>=8.1.7
+rich>=13.7.0
+python-dotenv>=1.0.0
+
+# HTTP Requests
+requests>=2.31.0
+
+# Utilities
+pydantic>=2.5.0

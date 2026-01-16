@@ -1,0 +1,30 @@
+feat: Initial release of OmniLaunch CLI v1.0.0
+
+🚀 OmniLaunch CLI - The Universal Multi-Chain Token Deployment Tool
+
+Features:
+- Support for 7 EVM chains (Ethereum, BSC, Polygon, Arbitrum, Avalanche, Base, Optimism)
+- Solana mainnet and devnet support
+- Interactive CLI wizard with Rich terminal UI
+- ERC20 tokens with tax, minting, and burning features
+- SPL tokens with metadata support
+- Automatic contract verification on explorers
+- EIP-1559 gas estimation
+- IPFS metadata upload support
+- Comprehensive error handling and security features
+
+Documentation:
+- Complete README with architecture diagrams
+- Quick start guide
+- Deployment checklist
+- Contribution guidelines
+- Project structure documentation
+- Example code and scripts
+
+Technical:
+- 3000+ lines of production-ready Python code
+- Modular architecture for easy extension
+- Test suite included
+- Setup validation scripts
+- Network connectivity testing
+- Full type hints and documentation

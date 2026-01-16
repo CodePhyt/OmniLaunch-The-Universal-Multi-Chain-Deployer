@@ -1,0 +1,31 @@
+ACT AS A DISTINGUISHED BLOCKCHAIN ENGINEER AND PYTHON ARCHITECT.
+**PROJECT:** "OmniLaunch CLI" - The ultimate open-source cross-chain token deployment tool.
+
+**GOAL:** Build a production-ready Python CLI that allows users to deploy tokens on ALL major networks (Ethereum, BSC, Polygon, Arbitrum, Avalanche, and SOLANA) using a single, unified interface.
+
+**CORE ARCHITECTURE:**
+1. **EVM Engine (web3.py):** - Support for any EVM-compatible chain via RPC URL.
+   - Use a secure, audited 'Standard ERC20' Solidity template (OpenZeppelin style).
+   - Features: Adjustable Tax (Fee), Mintable/Burnable toggles, and Auto-Verify on Etherscan/BscScan.
+2. **Solana Engine (solders & solana-py):**
+   - Direct SPL-Token creation (no Rust needed).
+   - Full Metaplex Metadata integration (Name, Symbol, Logo URI).
+   - Functions: Create Mint, Create ATA, Mint Supply, and 'Revoke Mint Authority' (for rug-pull safety).
+3. **Interactive UI (Rich library):**
+   - A beautiful Terminal UI with tables, spinners, and color-coded status messages.
+   - A step-by-step 'Token Wizard' to guide the user.
+
+**SYSTEM REQUIREMENTS & FLOW:**
+- **Project Structure:**
+  - `/contracts`: Minified Solidity templates for EVM.
+  - `/core`: `evm_engine.py` (Abstract class for all EVM) and `solana_engine.py`.
+  - `/utils`: Gas estimators, Metadata uploaders, and API connectors.
+  - `main.py`: The entry point that orchestrates everything.
+- **Security:** Handle Private Keys via `.env` or encrypted input. Never hardcode keys.
+- **Gas Management:** Implement dynamic gas estimation (EIP-1559 for EVM) and Priority Fees for Solana.
+
+**TASK:** - Generate the full folder structure and functional Python code.
+- Write a 'World-Class' README.md for GitHub with badges, architecture diagrams (in Mermaid/Markdown), and a "One-Command Deployment" guide.
+- Ensure the Solana part correctly handles the Metadata Pointer and Token-2022/Standard program differences.
+
+THIS MUST BE STAR-READY CODE. FOCUS ON ERROR HANDLING (Insufficient funds, RPC failure).

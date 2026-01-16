@@ -1,0 +1,3 @@
+"""
+OmniLaunch CLI Test Suite
+"""
